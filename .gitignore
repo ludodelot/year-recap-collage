@@ -1,0 +1,23 @@
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
+.env
+# personal media never belongs in this repository
+*.mp4
+*.mov
+*.m4v
+*.jpg
+*.jpeg
+*.png
+*.heic
+*.mp3
+*.m4a
+*.wav
+*.cube
+recap.json
+choices.json
+catalog.json
+plan.json
+cache/
+sheets/
